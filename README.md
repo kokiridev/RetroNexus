@@ -1,4 +1,6 @@
-## Nombre: RetroNexus
+## RetroNexus
+
+![RetroNexus](src/main/resources/assets/logo.png)
 
 ### Descripción: 
 Importa y reacondiciona consolas retro (NES, SNES, N64, Game Cube, etc).
@@ -8,12 +10,13 @@ Necesita una aplicación de escritorio para registrar las consolas, conocer
 su estado y calcular su precio de venta.
 
 ### Elemento principal, sus datos comunes y sus tipos, con los datos propios de cada tipo y su rango o lista de opciones (C1):
-**Elemento principal:** Consolas
-**Datos comunes:**
+**Elemento principal:** 
+- Consolas
 
-**Modelo:** NES, SNES, Nintendo 64, Game Cube, PlayStation
-**Región:** NTSC-U, NTSC-J, PAL
-**Costo de compra:** 10000 a 1200000
+**Datos comunes:**
+- **Modelo:** NES, SNES, Nintendo 64, Game Cube, PlayStation
+- **Región:** NTSC-U, NTSC-J, PAL
+- **Costo de compra:** 10000 a 1200000
 
 ### Tipos:
 
@@ -47,6 +50,7 @@ ni modificarse una vez registrada la consola:
 - **ORI:** Original de época
 - **REA:** Reacondicionada
 - **REP:** Replica Moderna
+
 **Ejemplo:** 
 - ORI-0175
 - REP-0616
