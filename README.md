@@ -30,7 +30,6 @@ su estado y calcular su precio de venta.
 - **Réplica moderna:** costo de compra * 1,25. Se agregan $8000 si tiene salida HDMI.
 
 
-
 ### Comportamiento común y tipos que lo comparten (C3):
 Una interfaz llamada **"garantizable"** que maneja los meses de garantía.
 
