@@ -52,6 +52,7 @@ ni modificarse una vez registrada la consola:
 
 **Ejemplo:** 
 - ORI-0175
+- REA-0327
 - REP-0616
 
 ### Valores del estado, en orden (C6):

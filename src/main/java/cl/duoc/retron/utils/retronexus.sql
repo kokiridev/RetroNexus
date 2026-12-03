@@ -18,16 +18,27 @@ CREATE TABLE retronexus.consola(
     tipo VARCHAR(20) NOT NULL,
 
     -- atributos de los hijos
-    anio_lanzamiento DATE NOT NULL,
-    estado_conserva VARCHAR(10) NOT NULL,
-    meses_garantia INT NOT NULL,
-    piezas_reemp INT NOT NULL,
-    cant_juegos INT NOT NULL,
-    salida_video VARCHAR(10) NOT NULL,
+    --ORIGINAL
+    anio_lanzamiento DATE NULL,
+    estado_conserva VARCHAR(10) NULL,
+
+    --REACONDICIONADA
+    meses_garantia INT NULL,
+    piezas_reemp INT NULL,
+
+    --REPLICA
+    cant_juegos INT NULL,
+    salida_video VARCHAR(10) NULL,
 
     -- clave foranea tienda:
-    rut_tienda VARCHAR(10),
+    rut_tienda VARCHAR(10) NOT NULL,
 
     FOREIGN KEY (rut_tienda)
     REFERENCES tienda (rut_tienda)
 );
+
+INSERT INTO tienda VALUES('76049717-7','WEPLAY','224815203');
+INSERT INTO tienda VALUES('76411180-K','MICROPLAY','227630681');
+INSERT INTO consola VALUES('ORI-0175','NINTENDO GAMECUBE','NTSC-U',163990,'INGRESADA','ORIGINAL','2001-09-14','BUENA',NULL,NULL,NULL,NULL,'76049717-7');
+INSERT INTO consola VALUES('REP-0616','SUPER NINTENDO (SNES)','NTSC-J',60990,'LISTA PARA DESPACHO','REPLICA',NULL,NULL,NULL,NULL,21,'AV','76049717-7');
+INSERT INTO consola VALUES('REA-0327','NINTENDO 64','PAL',210000,'REVISION','REACONDICIONADA',NULL,NULL,12,10,NULL,NULL,'76411180-K');
