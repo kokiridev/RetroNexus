@@ -31,7 +31,7 @@ su estado y calcular su precio de venta.
 
 
 ### Comportamiento común y tipos que lo comparten (C3):
-Una interfaz llamada **"garantizable"** que maneja los meses de garantía.
+Una interfaz llamada **"Garantizable"** que maneja los meses de garantía.
 
 - **Reacondicionada:** Devuelve los meses de garantía ingresados en el sistema.
 - **Réplica moderna:** Devuelve 6 meses fijos.
