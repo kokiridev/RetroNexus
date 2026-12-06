@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "RocknRoll One";
+    src: url("../fonts/RocknRollOne-Regular.ttf");
+}
+
+.root {
+    -fx-font-family: "RocknRoll One";
+    -fx-font-size: 16px;
+}

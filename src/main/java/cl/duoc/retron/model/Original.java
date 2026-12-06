@@ -4,15 +4,15 @@ import java.time.LocalDate;
 
 public class Original extends Consola{
     protected String estadoConservacion;
-    protected LocalDate anioLanzamiento;
+    protected LocalDate fechaLanzamiento;
 
     public Original() {
     }
 
-    public Original(String codigo, String modelo, String region, int costo, Tienda tienda, String estadoConservacion, LocalDate anioLanzamiento) {
+    public Original(String codigo, String modelo, String region, int costo, Tienda tienda, String estadoConservacion, LocalDate fechaLanzamiento) {
         super(codigo, modelo, region, costo, tienda);
-        this.estadoConservacion = estadoConservacion;
-        this.anioLanzamiento = anioLanzamiento;
+        setEstadoConservacion(estadoConservacion);
+        setFechaLanzamiento(fechaLanzamiento);
     }
 
     public String getEstadoConservacion() {
@@ -20,22 +20,43 @@ public class Original extends Consola{
     }
 
     public void setEstadoConservacion(String estadoConservacion) {
+        if (estadoConservacion == null || estadoConservacion.isBlank()) {
+            throw new IllegalArgumentException("El campo de conservación no puede quedar vacío.");
+        }
         this.estadoConservacion = estadoConservacion;
     }
 
-    public LocalDate getAnioLanzamiento() {
-        return anioLanzamiento;
+    public LocalDate getFechaLanzamiento() {
+        return fechaLanzamiento;
     }
 
-    public void setAnioLanzamiento(LocalDate anioLanzamiento) {
-        this.anioLanzamiento = anioLanzamiento;
+    public void setFechaLanzamiento(LocalDate fechaLanzamiento) {
+        if (fechaLanzamiento == null) {
+            throw new IllegalArgumentException("El campo de fecha de lanzamiento no puede quedar vacío.");
+        }
+        this.fechaLanzamiento = fechaLanzamiento;
     }
 
     @Override
     public String toString() {
         return super.toString() + "Original{" +
                 "estadoConservacion='" + estadoConservacion + '\'' +
-                ", anioLanzamiento=" + anioLanzamiento +
+                ", fechaLanzamiento=" + fechaLanzamiento +
                 '}';
+    }
+
+    @Override
+    public int calcularPrecioVenta() {
+        int precio = (int)(getCosto() * 1.60);
+        if(getEstadoConservacion().equals("EXCELENTE")) {
+            precio += 25000;
+        } else if (getEstadoConservacion().equals("REGULAR")) {
+            precio -= 15000;
+        }
+
+        if (precio < 1) {
+            throw new IllegalArgumentException("El precio no puede ser negativo.");
+        }
+        return precio;
     }
 }

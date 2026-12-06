@@ -9,8 +9,8 @@ public class ReplicaModerna extends Consola implements Garantizable {
 
     public ReplicaModerna(String codigo, String modelo, String region, int costo, Tienda tienda, int cantidadJuegos, String salidaVideo) {
         super(codigo, modelo, region, costo, tienda);
-        this.cantidadJuegos = cantidadJuegos;
-        this.salidaVideo = salidaVideo;
+        setCantidadJuegos(cantidadJuegos);
+        setSalidaVideo(salidaVideo);
     }
 
     public int getCantidadJuegos() {
@@ -18,6 +18,9 @@ public class ReplicaModerna extends Consola implements Garantizable {
     }
 
     public void setCantidadJuegos(int cantidadJuegos) {
+        if (cantidadJuegos < 1) {
+            throw new IllegalArgumentException("La cantidad de juegos debe ser mayor o igual a 1.");
+        }
         this.cantidadJuegos = cantidadJuegos;
     }
 
@@ -26,6 +29,9 @@ public class ReplicaModerna extends Consola implements Garantizable {
     }
 
     public void setSalidaVideo(String salidaVideo) {
+        if (salidaVideo == null || salidaVideo.isBlank()) {
+            throw new IllegalArgumentException("El campo salida de video no puede estar vacío.");
+        }
         this.salidaVideo = salidaVideo;
     }
 
@@ -39,6 +45,15 @@ public class ReplicaModerna extends Consola implements Garantizable {
 
     @Override
     public int mesesGarantia() {
-        return 0;
+        return 6;
+    }
+
+    @Override
+    public int calcularPrecioVenta() {
+        int precio = (int)(getCosto()*1.25);
+        if (getSalidaVideo().equals("HDMI")) {
+            precio += 8000;
+        }
+        return precio;
     }
 }

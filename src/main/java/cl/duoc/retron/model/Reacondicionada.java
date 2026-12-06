@@ -9,8 +9,8 @@ public class Reacondicionada extends Consola implements Garantizable {
 
     public Reacondicionada(String codigo, String modelo, String region, int costo, Tienda tienda, int mesesGarantia, int piezasReemplazadas) {
         super(codigo, modelo, region, costo, tienda);
-        this.mesesGarantia = mesesGarantia;
-        this.piezasReemplazadas = piezasReemplazadas;
+        setMesesGarantia(mesesGarantia);
+        setPiezasReemplazadas(piezasReemplazadas);
     }
 
     public int getMesesGarantia() {
@@ -18,6 +18,9 @@ public class Reacondicionada extends Consola implements Garantizable {
     }
 
     public void setMesesGarantia(int mesesGarantia) {
+        if (mesesGarantia < 2 || mesesGarantia > 12) {
+            throw new IllegalArgumentException("Los meses de garantía deben estar entre 2 a 12 meses.");
+        }
         this.mesesGarantia = mesesGarantia;
     }
 
@@ -26,6 +29,9 @@ public class Reacondicionada extends Consola implements Garantizable {
     }
 
     public void setPiezasReemplazadas(int piezasReemplazadas) {
+        if (piezasReemplazadas < 1 || piezasReemplazadas > 10) {
+            throw new IllegalArgumentException("Las piezas reemplazadas debe ser entre 1 a 10.");
+        }
         this.piezasReemplazadas = piezasReemplazadas;
     }
 
@@ -39,6 +45,11 @@ public class Reacondicionada extends Consola implements Garantizable {
 
     @Override
     public int mesesGarantia() {
-        return 0;
+        return getMesesGarantia();
+    }
+
+    @Override
+    public int calcularPrecioVenta() {
+        return (int) (getCosto() * 1.35) + (getMesesGarantia()*4000);
     }
 }

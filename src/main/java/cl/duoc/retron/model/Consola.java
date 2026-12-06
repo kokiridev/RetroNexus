@@ -91,4 +91,6 @@ public abstract class Consola {
                 ", costo=" + costo +
                 '}';
     }
+
+    public abstract int calcularPrecioVenta();
 }

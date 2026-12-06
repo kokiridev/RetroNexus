@@ -1,6 +1,6 @@
 ## RetroNexus
 
-![RetroNexus](src/main/resources/assets/logo.png)
+![RetroNexus](src/main/resources/assets/imagenes/logo.png)
 
 ### Descripción: 
 Importa y reacondiciona consolas retro (NES, SNES, N64, Game Cube, etc).
