@@ -2,8 +2,206 @@
     font-family: "RocknRoll One";
     src: url("../fonts/RocknRollOne-Regular.ttf");
 }
-
 .root {
     -fx-font-family: "RocknRoll One";
-    -fx-font-size: 16px;
+    -fx-font-size: 12px;
+}
+.label {
+    -fx-font-family: "RocknRoll One";
+}
+.header {
+    -fx-background-color: #101F3C;
+}
+.sidebar,
+.sidebar-scroll {
+    -fx-background-color: #19345B;
+}
+.contenido {
+    -fx-background-color: #EEF2F8;
+}
+.sidebar-scroll {
+    -fx-background: #19345B;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+.sidebar-scroll > .viewport {
+    -fx-background-color: #19345B;
+}
+.titulo-principal {
+    -fx-text-fill: #FFD447;
+    -fx-font-size: 26px;
+    -fx-alignment: CENTER;
+}
+.titulo-amarillo {
+    -fx-text-fill: #FFD447;
+    -fx-font-size: 15px;
+}
+.titulo-amarillo-chico {
+    -fx-text-fill: #FFD447;
+    -fx-font-size: 12px;
+}
+.titulo-seccion {
+    -fx-text-fill: #19345B;
+    -fx-font-size: 15px;
+}
+.subtitulo-grupo {
+    -fx-text-fill: #244B7A;
+    -fx-font-size: 13px;
+    -fx-padding: 0 0 4 0;
+}
+.campo-central {
+    -fx-text-fill: #19345B;
+    -fx-font-size: 11px;
+}
+.campo-lateral {
+    -fx-text-fill: #F4F7FC;
+    -fx-font-size: 11px;
+}
+.prefijo-codigo {
+    -fx-text-fill: #F4F7FC;
+    -fx-font-size: 12px;
+}
+.mensaje {
+    -fx-text-fill: #C0262D;
+    -fx-font-size: 12px;
+}
+.text-field {
+    -fx-background-color: #F4F7FC;
+    -fx-background-radius: 5;
+    -fx-border-color: #C5CFDF;
+    -fx-border-radius: 5;
+    -fx-text-fill: #19345B;
+    -fx-prompt-text-fill: #8A97AD;
+    -fx-font-size: 12px;
+    -fx-padding: 5 8 5 8;
+}
+.text-field:focused {
+    -fx-border-color: #FFD447;
+    -fx-border-width: 1.5;
+}
+.sidebar .text-field {
+    -fx-border-color: transparent;
+}
+.sidebar .text-field:focused {
+    -fx-border-color: #FFD447;
+}
+.combo-box-base {
+    -fx-background-color: #F4F7FC;
+    -fx-background-radius: 5;
+    -fx-border-color: #C5CFDF;
+    -fx-border-radius: 5;
+}
+.sidebar .combo-box-base {
+    -fx-border-color: transparent;
+}
+.combo-box-base:focused {
+    -fx-border-color: #FFD447;
+}
+.combo-box-base > .arrow-button {
+    -fx-background-color: transparent;
+}
+.combo-box-base > .arrow-button > .arrow {
+    -fx-background-color: #244B7A;
+}
+.date-picker > .text-field,
+.combo-box-base > .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.combo-box > .list-cell {
+    -fx-text-fill: #19345B;
+    -fx-font-size: 12px;
+}
+.button {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+    -fx-background-radius: 5;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+.btn-exito       { -fx-background-color: #21865B; }
+.btn-exito:hover { -fx-background-color: #28A06E; }
+.btn-peligro       { -fx-background-color: #BD3945; }
+.btn-peligro:hover { -fx-background-color: #D4485A; }
+.btn-advertencia       { -fx-background-color: #B88719; }
+.btn-advertencia:hover { -fx-background-color: #D19F2A; }
+.btn-neutro       { -fx-background-color: #52647D; }
+.btn-neutro:hover { -fx-background-color: #697D98; }
+.btn-principal       { -fx-background-color: #FFD447; -fx-text-fill: #101F3C; }
+.btn-principal:hover { -fx-background-color: #FFE17A; }
+.btn-secundario       { -fx-background-color: #244B7A; }
+.btn-secundario:hover { -fx-background-color: #2F5E98; }
+.button:pressed {
+    -fx-opacity: 0.85;
+}
+.separator:horizontal .line {
+    -fx-border-color: #244B7A;
+    -fx-border-width: 1 0 0 0;
+}
+.separator:vertical .line {
+    -fx-border-color: #C5CFDF;
+    -fx-border-width: 0 0 0 1;
+}
+.sidebar-scroll .scroll-bar:vertical {
+    -fx-background-color: #101F3C;
+}
+.sidebar-scroll .scroll-bar > .track {
+    -fx-background-color: #101F3C;
+    -fx-border-color: transparent;
+}
+.sidebar-scroll .scroll-bar > .thumb {
+    -fx-background-color: #52647D;
+    -fx-background-radius: 5;
+    -fx-background-insets: 0;
+}
+.sidebar-scroll .scroll-bar > .increment-button,
+.sidebar-scroll .scroll-bar > .decrement-button {
+    -fx-background-color: #101F3C;
+    -fx-padding: 0;
+}
+.sidebar-scroll .scroll-bar .increment-arrow,
+.sidebar-scroll .scroll-bar .decrement-arrow {
+    -fx-padding: 0;
+    -fx-shape: " ";
+}
+.table-view {
+    -fx-background-color: #19345B;
+    -fx-control-inner-background: #19345B;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 0;
+}
+.table-view .column-header-background {
+    -fx-background-color: #244B7A;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #244B7A;
+    -fx-border-color: transparent;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+}
+.table-row-cell {
+    -fx-background-color: #19345B;
+}
+.table-row-cell:odd {
+    -fx-background-color: #1E3D6B;
+}
+.table-row-cell:empty {
+    -fx-background-color: transparent;
+}
+.table-row-cell:selected {
+    -fx-background-color: #FFD447;
+}
+.table-view .table-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F4F7FC;
+    -fx-font-size: 12px;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #101F3C;
+}
+.table-view .placeholder .label {
+    -fx-text-fill: #F4F7FC;
 }

@@ -17,10 +17,10 @@ public class App extends Application {
                 Objects.requireNonNull(getClass().getResourceAsStream("/assets/imagenes/favicon.png"))
         );
 
-        Font.loadFont(getClass().getResourceAsStream("/assets/fonts/RocknRollOne-Regular.ttf"), 16);
+        //Font.loadFont(getClass().getResourceAsStream("/assets/fonts/RocknRollOne-Regular.ttf"), 12);
 
         FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource("view/consola-view.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 600, 400);
+        Scene scene = new Scene(fxmlLoader.load(), 1016, 571);
         stage.setTitle("Retro Nexus");
         stage.setScene(scene);
         stage.getIcons().add(icon);
