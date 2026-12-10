@@ -24,9 +24,9 @@ public class ConsolaController {
     @FXML private TextArea textAreaDescripcion;
     @FXML private DatePicker datePickerLanzamiento;
     @FXML private ComboBox<String> comboBoxConservacion;
-    @FXML private TextField textFieldMesesGarantia;
-    @FXML private TextField textFieldPiezasReemplazadas;
-    @FXML private TextField textFieldCantidadDeJuegos;
+    @FXML private Spinner<Integer> spinnerMesesGarantia;
+    @FXML private Spinner<Integer> spinnerPiezasReemplazadas;
+    @FXML private Spinner<Integer> spinnerCantidadDeJuegos;
     @FXML private ComboBox<String> comboBoxSalidaVideo;
     @FXML private Button buttonAgregar;
     @FXML private Button buttonModificar;

@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
 <?import javafx.geometry.*?>
-<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<BorderPane fx:controller="cl.duoc.retron.controller.ConsolaController" minHeight="560.0" minWidth="960.0" prefHeight="680.0" prefWidth="1100.0" stylesheets="@../../../../assets/styles/estilo.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+<BorderPane minHeight="560.0" minWidth="960.0" prefHeight="680.0" prefWidth="1100.0" stylesheets="@../../../../assets/styles/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.retron.controller.ConsolaController">
    <top>
       <HBox alignment="CENTER_LEFT" spacing="20.0" styleClass="header" BorderPane.alignment="CENTER">
          <padding>
@@ -166,13 +164,21 @@
                      <children>
                         <Label styleClass="subtitulo-grupo" text="Reacondicionada" />
                         <Label styleClass="campo-central" text="Meses de Garantía" />
-                        <TextField fx:id="textFieldMesesGarantia" disable="true" maxWidth="Infinity" promptText="Meses de garantía" />
+                        <Spinner fx:id="spinnerMesesGarantia" editable="true" maxWidth="Infinity">
+                           <valueFactory>
+                              <SpinnerValueFactory.IntegerSpinnerValueFactory initialValue="2" max="12" min="2" />
+                           </valueFactory>
+                        </Spinner>
                         <Label styleClass="campo-central" text="Piezas Reemplazadas">
                            <VBox.margin>
                               <Insets top="6.0" />
                            </VBox.margin>
                         </Label>
-                        <TextField fx:id="textFieldPiezasReemplazadas" disable="true" maxWidth="Infinity" promptText="Piezas reemplazadas" />
+                        <Spinner fx:id="spinnerPiezasReemplazadas" editable="true" maxWidth="Infinity">
+                           <valueFactory>
+                              <SpinnerValueFactory.IntegerSpinnerValueFactory initialValue="1" max="10" min="1" />
+                           </valueFactory>
+                        </Spinner>
                      </children>
                   </VBox>
 
@@ -184,7 +190,11 @@
                      <children>
                         <Label styleClass="subtitulo-grupo" text="Replica Moderna" />
                         <Label styleClass="campo-central" text="Cantidad de Juegos" />
-                        <TextField fx:id="textFieldCantidadDeJuegos" disable="true" maxWidth="Infinity" promptText="Cantidad de juegos" />
+                        <Spinner fx:id="spinnerCantidadDeJuegos" editable="true" maxWidth="Infinity">
+                           <valueFactory>
+                              <SpinnerValueFactory.IntegerSpinnerValueFactory initialValue="1" max="2147483647" min="1" />
+                           </valueFactory>
+                        </Spinner>
                         <Label styleClass="campo-central" text="Salida de Video">
                            <VBox.margin>
                               <Insets top="6.0" />

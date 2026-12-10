@@ -56,6 +56,30 @@ public class ConsolaRepository {
         return resp;
     }
 
+    public int consultarCapacidad(String rut) throws SQLException {
+        int capacidad = 0;
+        try {
+            coneLocal = new Conexion().getCone();
+            String sql = """
+                         SELECT capacidad_total - (SELECT COUNT(*) FROM consola WHERE rut_tienda=?)
+                         FROM tienda WHERE rut_tienda=?
+                         """;
+            PreparedStatement ps = coneLocal.prepareStatement(sql);
+            ps.setString(1,rut);
+            ps.setString(2,rut);
+
+            ResultSet rs = ps.executeQuery();
+            while (rs.next()){
+                capacidad = rs.getInt(1);
+            }
+        } catch (Exception ex) {
+            System.err.println(ex.getMessage());
+        } finally {
+            coneLocal.close();
+        }
+        return capacidad;
+    }
+
     public Tienda obtenerTienda(String rut) throws SQLException {
         Tienda t = null;
         try {
