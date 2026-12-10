@@ -1,5 +1,6 @@
 package cl.duoc.retron.model;
 
+import java.sql.Date;
 import java.time.LocalDate;
 
 public class Original extends Consola{
@@ -9,8 +10,8 @@ public class Original extends Consola{
     public Original() {
     }
 
-    public Original(String codigo, String modelo, String region, int costo, Tienda tienda, String estadoConservacion, LocalDate fechaLanzamiento) {
-        super(codigo, modelo, region, costo, tienda);
+    public Original(String codigo, String modelo, String region, String descripcion, String estado, int costo, Tienda tienda, String tipo, String estadoConservacion, LocalDate fechaLanzamiento) {
+        super(codigo, modelo, region, descripcion, estado, costo, tienda, tipo);
         setEstadoConservacion(estadoConservacion);
         setFechaLanzamiento(fechaLanzamiento);
     }

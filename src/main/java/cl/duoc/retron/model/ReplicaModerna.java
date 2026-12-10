@@ -7,8 +7,8 @@ public class ReplicaModerna extends Consola implements Garantizable {
     public ReplicaModerna() {
     }
 
-    public ReplicaModerna(String codigo, String modelo, String region, int costo, Tienda tienda, int cantidadJuegos, String salidaVideo) {
-        super(codigo, modelo, region, costo, tienda);
+    public ReplicaModerna(String codigo, String modelo, String region, String descripcion, String estado, int costo, Tienda tienda, String tipo, int cantidadJuegos, String salidaVideo) {
+        super(codigo, modelo, region, descripcion, estado, costo, tienda, tipo);
         setCantidadJuegos(cantidadJuegos);
         setSalidaVideo(salidaVideo);
     }

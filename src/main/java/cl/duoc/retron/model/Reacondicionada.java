@@ -7,8 +7,8 @@ public class Reacondicionada extends Consola implements Garantizable {
     public Reacondicionada() {
     }
 
-    public Reacondicionada(String codigo, String modelo, String region, int costo, Tienda tienda, int mesesGarantia, int piezasReemplazadas) {
-        super(codigo, modelo, region, costo, tienda);
+    public Reacondicionada(String codigo, String modelo, String region, String descripcion, String estado, int costo, Tienda tienda, String tipo, int mesesGarantia, int piezasReemplazadas) {
+        super(codigo, modelo, region, descripcion, estado, costo, tienda, tipo);
         setMesesGarantia(mesesGarantia);
         setPiezasReemplazadas(piezasReemplazadas);
     }

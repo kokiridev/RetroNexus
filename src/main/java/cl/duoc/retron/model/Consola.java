@@ -1,19 +1,22 @@
 package cl.duoc.retron.model;
 
 public abstract class Consola {
-    protected String codigo, modelo, region;
+    protected String codigo, modelo, region, descripcion, estado, tipo;
     protected Tienda tienda;
     protected int costo;
 
     public Consola() {
     }
 
-    public Consola(String codigo, String modelo, String region, int costo, Tienda tienda) {
+    public Consola(String codigo, String modelo, String region, String descripcion, String estado, int costo, Tienda tienda, String tipo) {
         setCodigo(codigo);
         setModelo(modelo);
         setRegion(region);
+        setDescripcion(descripcion);
+        setEstado(estado);
         setCosto(costo);
         setTienda(tienda);
+        setTipo(tipo);
     }
 
     public String getCodigo() {
@@ -59,6 +62,31 @@ public abstract class Consola {
         this.region = region;
     }
 
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public void setDescripcion(String descripcion) {
+        if (descripcion.length() > 3000) {
+            throw new IllegalArgumentException("La descripción no puede superar los 3000 caracteres.");
+        }
+        this.descripcion = descripcion;
+    }
+
+    public String getEstado() {
+        return estado;
+    }
+
+    public void setEstado(String estado) {
+        if (estado == null || estado.isBlank()) {
+            throw new IllegalArgumentException("El campo estado no puede quedar vacío.");
+        }
+        if(estado.length() > 30) {
+            throw new IllegalArgumentException("El estado no puede superar los 30 caracteres.");
+        }
+        this.estado = estado;
+    }
+
     public int getCosto() {
         return costo;
     }
@@ -76,9 +104,23 @@ public abstract class Consola {
 
     public void setTienda(Tienda tienda) {
         if(tienda == null){
-            throw new IllegalArgumentException("El campo tienda no puede quedar vacío, ¡debes agregar una tienda!");
+            throw new IllegalArgumentException("El campo tienda no puede quedar vacío, ¡debes asociar una tienda!");
         }
         this.tienda = tienda;
+    }
+
+    public String getTipo() {
+        return tipo;
+    }
+
+    public void setTipo(String tipo) {
+        if (tipo == null || tipo.isBlank()){
+            throw new IllegalArgumentException("El campo tipo no puede quedar vacío.");
+        }
+        if(tipo.length() > 20) {
+            throw new IllegalArgumentException("El tipo no puede superar los 20 caracteres.");
+        }
+        this.tipo = tipo;
     }
 
     @Override
@@ -87,6 +129,9 @@ public abstract class Consola {
                 "codigo='" + codigo + '\'' +
                 ", modelo='" + modelo + '\'' +
                 ", region='" + region + '\'' +
+                ", descripcion='" + descripcion + '\'' +
+                ", estado='" + estado + '\'' +
+                ", tipo='" + tipo + '\'' +
                 ", tienda=" + tienda +
                 ", costo=" + costo +
                 '}';
