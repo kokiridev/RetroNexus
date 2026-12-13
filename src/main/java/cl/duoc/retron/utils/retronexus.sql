@@ -20,15 +20,15 @@ CREATE TABLE retronexus.consola(
     tipo VARCHAR(20) NOT NULL,
 
     -- atributos de los hijos
-    --ORIGINAL
+    -- ORIGINAL
     fecha_lanzamiento DATE NULL,
     estado_conserva VARCHAR(10) NULL,
 
-    --REACONDICIONADA
+    -- REACONDICIONADA
     meses_garantia INT NULL,
     piezas_reemp INT NULL,
 
-    --REPLICA
+    -- REPLICA
     cant_juegos INT NULL,
     salida_video VARCHAR(10) NULL,
 

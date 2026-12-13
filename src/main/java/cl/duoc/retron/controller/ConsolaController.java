@@ -96,16 +96,22 @@ public class ConsolaController {
         spinnerCantidadDeJuegos.getEditor().textProperty().addListener((observable, oldValue, newValue) -> {
             if (!newValue.matches("\\d*")) {
                 spinnerCantidadDeJuegos.getEditor().setText(newValue.replaceAll("\\D", ""));
+            } else if (newValue.length() != 6) {
+                spinnerCantidadDeJuegos.getEditor().setText(newValue.substring(0, 6));
             }
         });
         spinnerMesesGarantia.getEditor().textProperty().addListener((observable, oldValue, newValue) -> {
             if (!newValue.matches("\\d*")) {
                 spinnerMesesGarantia.getEditor().setText(newValue.replaceAll("\\D", ""));
+            } else if (newValue.length() != 2) {
+                spinnerCantidadDeJuegos.getEditor().setText(newValue.substring(0, 2));
             }
         });
         spinnerPiezasReemplazadas.getEditor().textProperty().addListener((observable, oldValue, newValue) -> {
             if (!newValue.matches("\\d*")) {
                 spinnerPiezasReemplazadas.getEditor().setText(newValue.replaceAll("\\D", ""));
+            } else if (newValue.length() != 2) {
+                spinnerCantidadDeJuegos.getEditor().setText(newValue.substring(0, 2));
             }
         });
 
@@ -132,6 +138,7 @@ public class ConsolaController {
             spinnerPiezasReemplazadas.getValueFactory().setValue(1);
             spinnerCantidadDeJuegos.getValueFactory().setValue(1);
             comboBoxSalidaVideo.setValue(null);
+            // recarga el promptText:
             comboBoxConservacion.setSkin(new ComboBoxListViewSkin<>(comboBoxConservacion));
             comboBoxSalidaVideo.setSkin(new ComboBoxListViewSkin<>(comboBoxSalidaVideo));
 
@@ -191,9 +198,11 @@ public class ConsolaController {
         alerta.setTitle("Retro Nexus");
         alerta.setHeaderText("Información");
         alerta.setContentText(mensaje);
+        // configuración para mostrar el favicon en la ventana de Alert (mensajes/alertas):
+        // Recurso: https://code.makery.ch/blog/javafx-dialogs-official/#styling-the-dialogs
         Stage stage = (Stage)
         alerta.getDialogPane().getScene().getWindow();
-        stage.getIcons().add(new Image(Objects.requireNonNull(getClass().getResourceAsStream("/assets/imagenes/favicon.png"))));
+        stage.getIcons().add(new Image(Objects.requireNonNull(this.getClass().getResourceAsStream("/assets/imagenes/favicon.png"))));
         alerta.show();
     }
 
@@ -273,17 +282,27 @@ public class ConsolaController {
             int costo = Integer.parseInt(textFieldCosto.getText());
             String estado = comboBoxEstado.getValue();
             String tipo = comboBoxTipo.getValue();
-            if(tipo.equals("ORIGINAL")) {
+            if("ORIGINAL".equals(tipo)) {
                 LocalDate fechaLanzamiento = datePickerLanzamiento.getValue();
                 String estadoConservacion = comboBoxConservacion.getValue();
                 c = new Original("ORI-"+codigo,modelo,region,descripcion,estado,costo,tienda,tipo,estadoConservacion,fechaLanzamiento);
-            } else if (tipo.equals("REACONDICIONADA")) {
-                int mesesGarantia = spinnerMesesGarantia.getValue();
-                int piezasReemplazadas = spinnerPiezasReemplazadas.getValue();
+            } else if ("REACONDICIONADA".equals(tipo)) {
+                // Al usar Integer en vez de int se puede verificar si el spinner se dejó null o no.
+                // Así hay más control de lo que ingresa el usuario.
+                Integer mesesGarantia = spinnerMesesGarantia.getValue();
+                Integer piezasReemplazadas = spinnerPiezasReemplazadas.getValue();
+                if (mesesGarantia == null || piezasReemplazadas == null) {
+                    labelMensaje.setText("Complete los campos numéricos para continuar.");
+                    return;
+                }
                 c = new Reacondicionada("REA-"+codigo,modelo,region,descripcion,estado,costo,tienda,tipo,mesesGarantia,piezasReemplazadas);
-            } else if (tipo.equals("REPLICA")) {
-                int cantidadJuegos = spinnerCantidadDeJuegos.getValue();
+            } else if ("REPLICA".equals(tipo)) {
+                Integer cantidadJuegos = spinnerCantidadDeJuegos.getValue();
                 String salidaVideo = comboBoxSalidaVideo.getValue();
+                if (cantidadJuegos == null) {
+                    labelMensaje.setText("Complete los campos numéricos para continuar.");
+                    return;
+                }
                 c = new ReplicaModerna("REP-"+codigo,modelo,region,descripcion,estado,costo,tienda,tipo,cantidadJuegos,salidaVideo);
             } else {
                 labelMensaje.setText("Tipo de consola inválido, ingrese un tipo válido.");
@@ -326,17 +345,25 @@ public class ConsolaController {
             int costo = Integer.parseInt(textFieldCosto.getText());
             String estado = comboBoxEstado.getValue();
             String tipo = comboBoxTipo.getValue();
-            if(tipo.equals("ORIGINAL")) {
+            if("ORIGINAL".equals(tipo)) {
                 LocalDate fechaLanzamiento = datePickerLanzamiento.getValue();
                 String estadoConservacion = comboBoxConservacion.getValue();
                 c = new Original("ORI-"+codigo,modelo,region,descripcion,estado,costo,tienda,tipo,estadoConservacion,fechaLanzamiento);
-            } else if (tipo.equals("REACONDICIONADA")) {
-                int mesesGarantia = spinnerMesesGarantia.getValue();
-                int piezasReemplazadas = spinnerPiezasReemplazadas.getValue();
+            } else if ("REACONDICIONADA".equals(tipo)) {
+                Integer mesesGarantia = spinnerMesesGarantia.getValue();
+                Integer piezasReemplazadas = spinnerPiezasReemplazadas.getValue();
+                if (mesesGarantia == null || piezasReemplazadas == null) {
+                    labelMensaje.setText("Complete los campos numéricos para continuar.");
+                    return;
+                }
                 c = new Reacondicionada("REA-"+codigo,modelo,region,descripcion,estado,costo,tienda,tipo,mesesGarantia,piezasReemplazadas);
-            } else if (tipo.equals("REPLICA")) {
-                int cantidadJuegos = spinnerCantidadDeJuegos.getValue();
+            } else if ("REPLICA".equals(tipo)) {
+                Integer cantidadJuegos = spinnerCantidadDeJuegos.getValue();
                 String salidaVideo = comboBoxSalidaVideo.getValue();
+                if (cantidadJuegos == null) {
+                    labelMensaje.setText("Complete los campos numéricos para continuar.");
+                    return;
+                }
                 c = new ReplicaModerna("REP-"+codigo,modelo,region,descripcion,estado,costo,tienda,tipo,cantidadJuegos,salidaVideo);
             } else {
                 labelMensaje.setText("Tipo de consola inválido, ingrese un tipo válido.");
@@ -344,6 +371,9 @@ public class ConsolaController {
             }
 
             Consola consolaOriginal = new ConsolaRepository().obtenerConsola(codigoCompleto);
+            if (consolaOriginal == null) {
+                labelMensaje.setText("Esa consola no existe, búscala y luego modificala.");
+            }
 
             if (tienda != null) {
                 if (consolaOriginal.getTienda() == null || !consolaOriginal.getTienda().getRut().equals(tienda.getRut())) {
@@ -379,7 +409,7 @@ public class ConsolaController {
         labelPrefix.setDisable(false);
         comboBoxTipo.setValue(null);
         comboBoxTipo.setDisable(false);
-        comboBoxTipo.setSkin(new ComboBoxListViewSkin<>(comboBoxTipo));
+        comboBoxTipo.setSkin(new ComboBoxListViewSkin<>(comboBoxTipo)); // recarga el promptText
         labelPrefix.setText("XX");
         textFieldCodigo.setText("");
         textFieldCodigo.setDisable(false);

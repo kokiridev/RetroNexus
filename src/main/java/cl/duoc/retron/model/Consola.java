@@ -27,8 +27,8 @@ public abstract class Consola {
         if (codigo == null || codigo.isBlank()) {
             throw new IllegalArgumentException("El campo código no puede quedar vacío.");
         }
-        if(codigo.length() > 8) {
-            throw new IllegalArgumentException("El código no puede ser mayor a 8 dígitos.");
+        if(codigo.length() != 8) {
+            throw new IllegalArgumentException("El código no puede ser menor ni mayor a 4 dígitos.");
         }
         this.codigo = codigo;
     }
@@ -92,8 +92,8 @@ public abstract class Consola {
     }
 
     public void setCosto(int costo) {
-        if (costo < 1) {
-            throw new IllegalArgumentException("El costo no puede ser menor a 1.");
+        if (costo < 10000 || costo > 1200000) {
+            throw new IllegalArgumentException("El costo no puede ser inferior a $10.000 o superior a $1.200.000");
         }
         this.costo = costo;
     }
