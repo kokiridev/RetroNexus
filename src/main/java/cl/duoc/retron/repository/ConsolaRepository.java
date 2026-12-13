@@ -80,6 +80,28 @@ public class ConsolaRepository {
         return capacidad;
     }
 
+    public int verificarConsolaAsociada(String rut) throws SQLException {
+        int consolasAsociadas = 0;
+        try {
+            coneLocal = new Conexion().getCone();
+            String sql = """
+                         SELECT COUNT(*) FROM consola WHERE rut_tienda=?
+                         """;
+            PreparedStatement ps = coneLocal.prepareStatement(sql);
+            ps.setString(1,rut);
+
+            ResultSet rs = ps.executeQuery();
+            while (rs.next()){
+                consolasAsociadas = rs.getInt(1);
+            }
+        } catch (Exception ex) {
+            System.err.println(ex.getMessage());
+        } finally {
+            coneLocal.close();
+        }
+        return consolasAsociadas;
+    }
+
     public Tienda obtenerTienda(String rut) throws SQLException {
         Tienda t = null;
         try {
@@ -101,6 +123,31 @@ public class ConsolaRepository {
             coneLocal.close();
         }
         return t;
+    }
+
+    public ArrayList<Tienda> obtenerTiendas() throws SQLException {
+        ArrayList<Tienda> tiendas = new ArrayList<>();
+        Tienda t = null;
+        try {
+            coneLocal = new Conexion().getCone();
+            String sql = "SELECT * FROM tienda";
+            PreparedStatement ps = coneLocal.prepareStatement(sql);
+
+            ResultSet rs = ps.executeQuery();
+            while (rs.next()) {
+                String rut = rs.getString(1);
+                String nombre = rs.getString(2);
+                String telefono = rs.getString(3);
+                int capacidad = rs.getInt(4);
+                t = new Tienda(rut,nombre,telefono,capacidad);
+                tiendas.add(t);
+            }
+        } catch (Exception ex){
+            System.err.println(ex.getMessage());
+        } finally {
+            coneLocal.close();
+        }
+        return tiendas;
     }
 
     //CONSOLA

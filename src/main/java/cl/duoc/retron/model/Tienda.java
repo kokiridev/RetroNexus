@@ -69,11 +69,6 @@ public class Tienda {
 
     @Override
     public String toString() {
-        return "Tienda{" +
-                "rut='" + rut + '\'' +
-                ", nombre='" + nombre + '\'' +
-                ", telefono='" + telefono + '\'' +
-                ", capacidadTotal=" + capacidadTotal +
-                '}';
+        return nombre;
     }
 }

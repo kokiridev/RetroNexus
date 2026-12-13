@@ -67,7 +67,7 @@ public abstract class Consola {
     }
 
     public void setDescripcion(String descripcion) {
-        if (descripcion.length() > 3000) {
+        if (descripcion != null && descripcion.length() > 3000) {
             throw new IllegalArgumentException("La descripción no puede superar los 3000 caracteres.");
         }
         this.descripcion = descripcion;

@@ -25,8 +25,8 @@
                      <children>
                         <Label fx:id="labelTituloCodigo" styleClass="titulo-amarillo-chico" text="Código" />
                         <TextField fx:id="textFieldBuscarCodigo" maxWidth="Infinity" promptText="Ingrese el código a buscar" HBox.hgrow="ALWAYS" />
-                        <Button fx:id="buttonBuscar" minWidth="100.0" mnemonicParsing="false" styleClass="btn-principal" text="Buscar" />
-                        <Button fx:id="buttonListarTodo" minWidth="110.0" mnemonicParsing="false" styleClass="btn-secundario" text="Listar todo" />
+                        <Button fx:id="buttonBuscar" minWidth="100.0" mnemonicParsing="false" onAction="#buscar" styleClass="btn-principal" text="Buscar" />
+                        <Button fx:id="buttonListarTodo" minWidth="110.0" mnemonicParsing="false" onAction="#listarTodo" styleClass="btn-secundario" text="Listar todo" />
                      </children>
                   </HBox>
                </children>
@@ -42,6 +42,8 @@
                   <Insets bottom="16.0" left="14.0" right="14.0" top="14.0" />
                </padding>
                <children>
+                  <VBox fx:id="vBoxDatosTienda" spacing="10.0">
+                     <children>
                   <Label fx:id="labelDatosTienda" styleClass="titulo-amarillo" text="Datos tienda" />
                   <VBox spacing="3.0">
                      <children>
@@ -67,14 +69,18 @@
                         <TextField fx:id="textFieldCapacidad" maxWidth="Infinity" promptText="Capacidad de consolas" />
                      </children>
                   </VBox>
+                  <Button fx:id="buttonAgregarTienda" maxWidth="Infinity" mnemonicParsing="false" onAction="#agregarTienda" styleClass="btn-exito" text="Registrar" />
                   <HBox spacing="10.0">
                      <children>
-                        <Button fx:id="buttonAgregarTienda" maxWidth="Infinity" mnemonicParsing="false" styleClass="btn-exito" text="Registrar" HBox.hgrow="ALWAYS" />
-                        <Button fx:id="buttonEliminarTienda" maxWidth="Infinity" mnemonicParsing="false" styleClass="btn-peligro" text="Eliminar" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="buttonLimpiarTienda" maxWidth="Infinity" mnemonicParsing="false" onAction="#limpiarTienda" styleClass="btn-neutro" text="Limpiar" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="buttonEliminarTienda" maxWidth="Infinity" mnemonicParsing="false" onAction="#eliminarTienda" styleClass="btn-peligro" text="Eliminar" HBox.hgrow="ALWAYS" />
                      </children>
                   </HBox>
-
+                     </children>
+                  </VBox>
                   <Separator />
+                  <VBox fx:id="vBoxDatosConsola" spacing="10.0">
+                     <children>
                   <Label fx:id="labelDatosConsola" styleClass="titulo-amarillo" text="Datos Consola" />
                   <VBox spacing="3.0">
                      <children>
@@ -124,6 +130,8 @@
                         <TextArea fx:id="textAreaDescripcion" maxWidth="Infinity" prefRowCount="3" promptText="Ingrese una descripción" wrapText="true" />
                      </children>
                   </VBox>
+                     </children>
+                  </VBox>
                </children>
             </VBox>
          </content>
@@ -139,25 +147,25 @@
 
             <HBox spacing="0.0">
                <children>
-                  <VBox maxWidth="Infinity" minWidth="150.0" prefWidth="150.0" spacing="4.0" HBox.hgrow="ALWAYS">
+                  <VBox fx:id="vBoxOriginal" disable="true" maxWidth="Infinity" minWidth="150.0" prefWidth="150.0" spacing="4.0" HBox.hgrow="ALWAYS">
                      <padding>
                         <Insets right="12.0" />
                      </padding>
                      <children>
                         <Label styleClass="subtitulo-grupo" text="Original" />
                         <Label styleClass="campo-central" text="Fecha de Lanzamiento" />
-                        <DatePicker fx:id="datePickerLanzamiento" disable="true" maxWidth="Infinity" promptText="Seleccione fecha" />
+                        <DatePicker fx:id="datePickerLanzamiento" maxWidth="Infinity" promptText="Seleccione fecha" />
                         <Label styleClass="campo-central" text="Estado Conservación">
                            <VBox.margin>
                               <Insets top="6.0" />
                            </VBox.margin>
                         </Label>
-                        <ComboBox fx:id="comboBoxConservacion" disable="true" maxWidth="Infinity" promptText="Seleccione estado" />
+                        <ComboBox fx:id="comboBoxConservacion" maxWidth="Infinity" promptText="Seleccione la conservación" />
                      </children>
                   </VBox>
 
                   <Separator orientation="VERTICAL" />
-                  <VBox maxWidth="Infinity" minWidth="150.0" prefWidth="150.0" spacing="4.0" HBox.hgrow="ALWAYS">
+                  <VBox fx:id="vBoxReacondicionada" disable="true" maxWidth="Infinity" minWidth="150.0" prefWidth="150.0" spacing="4.0" HBox.hgrow="ALWAYS">
                      <padding>
                         <Insets left="12.0" right="12.0" />
                      </padding>
@@ -183,7 +191,7 @@
                   </VBox>
 
                   <Separator orientation="VERTICAL" />
-                  <VBox maxWidth="Infinity" minWidth="150.0" prefWidth="150.0" spacing="4.0" HBox.hgrow="ALWAYS">
+                  <VBox fx:id="vBoxReplicaModerna" disable="true" maxWidth="Infinity" minWidth="150.0" prefWidth="150.0" spacing="4.0" HBox.hgrow="ALWAYS">
                      <padding>
                         <Insets left="12.0" right="12.0" />
                      </padding>
@@ -200,7 +208,7 @@
                               <Insets top="6.0" />
                            </VBox.margin>
                         </Label>
-                        <ComboBox fx:id="comboBoxSalidaVideo" disable="true" maxWidth="Infinity" promptText="Seleccione salida" />
+                        <ComboBox fx:id="comboBoxSalidaVideo" maxWidth="Infinity" promptText="Seleccione la salida de video" />
                      </children>
                   </VBox>
 
@@ -210,6 +218,12 @@
                         <Insets left="12.0" />
                      </padding>
                      <children>
+                        <Label styleClass="subtitulo-grupo" text="Tienda asociada" />
+                        <ComboBox fx:id="comboBoxTiendaAsociada" maxWidth="Infinity" promptText="Seleccione la tienda asociada">
+                           <VBox.margin>
+                              <Insets bottom="10.0" />
+                           </VBox.margin>
+                        </ComboBox>
                         <Label styleClass="subtitulo-grupo" text="Acciones" />
                         <GridPane hgap="10.0" vgap="12.0">
                            <columnConstraints>
@@ -217,10 +231,10 @@
                               <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
                            </columnConstraints>
                            <children>
-                              <Button fx:id="buttonAgregar" maxWidth="Infinity" mnemonicParsing="false" styleClass="btn-exito" text="Agregar" GridPane.columnIndex="0" GridPane.rowIndex="0" />
-                              <Button fx:id="buttonModificar" maxWidth="Infinity" mnemonicParsing="false" styleClass="btn-advertencia" text="Modificar" GridPane.columnIndex="1" GridPane.rowIndex="0" />
-                              <Button fx:id="buttonLimpiar" maxWidth="Infinity" mnemonicParsing="false" styleClass="btn-neutro" text="Limpiar" GridPane.columnIndex="0" GridPane.rowIndex="1" />
-                              <Button fx:id="buttonEliminar" maxWidth="Infinity" mnemonicParsing="false" styleClass="btn-peligro" text="Eliminar" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                              <Button fx:id="buttonAgregar" maxWidth="Infinity" mnemonicParsing="false" onAction="#agregarConsola" styleClass="btn-exito" text="Agregar" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                              <Button fx:id="buttonModificar" maxWidth="Infinity" mnemonicParsing="false" onAction="#modificarConsola" styleClass="btn-advertencia" text="Modificar" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                              <Button fx:id="buttonLimpiar" maxWidth="Infinity" mnemonicParsing="false" onAction="#limpiarConsola" styleClass="btn-neutro" text="Limpiar" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                              <Button fx:id="buttonEliminar" maxWidth="Infinity" mnemonicParsing="false" onAction="#eliminarConsola" styleClass="btn-peligro" text="Eliminar" GridPane.columnIndex="1" GridPane.rowIndex="1" />
                            </children>
                            <VBox.margin>
                               <Insets top="6.0" />
@@ -246,10 +260,10 @@
                   <TableColumn fx:id="tableColumnModelo" prefWidth="160.0" text="Modelo" />
                   <TableColumn fx:id="tableColumnTienda" prefWidth="100.0" text="Tienda" />
                   <TableColumn fx:id="tableColumnTipo" prefWidth="90.0" text="Tipo" />
-                  <TableColumn fx:id="tableColumnRegion" prefWidth="90.0" text="Región" />
+                  <TableColumn fx:id="tableColumnRegion" prefWidth="72.0" text="Región" />
                   <TableColumn fx:id="tableColumnCosto" prefWidth="90.0" text="Costo" />
-                  <TableColumn fx:id="tableColumnPrecioVenta" prefWidth="120.0" text="Precio de Venta" />
-                  <TableColumn fx:id="tableColumnEstado" prefWidth="110.0" text="Estado" />
+                  <TableColumn fx:id="tableColumnPrecioVenta" prefWidth="92.0" text="Precio de Venta" />
+                  <TableColumn fx:id="tableColumnEstado" prefWidth="125.0" text="Estado" />
                </columns>
             </TableView>
          </children>
