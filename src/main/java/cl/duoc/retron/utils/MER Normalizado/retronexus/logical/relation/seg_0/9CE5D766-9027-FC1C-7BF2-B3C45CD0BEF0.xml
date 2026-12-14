@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_1" directorySegmentName="seg_0" id="9CE5D766-9027-FC1C-7BF2-B3C45CD0BEF0">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:53:52 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<sourcePk>E3D90950-2B3C-63E2-21ED-4E2B85B0DDF3</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>836E3448-DE29-7CE4-749E-1C3E9D900E8D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8A291E2A-3BCA-73FF-20C4-8AE33E4442B5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

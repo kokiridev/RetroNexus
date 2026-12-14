@@ -1,0 +1,210 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3652B185-F7AF-7B96-AE51-17C76C4C6614" name="CONSOLA">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>8A291E2A-3BCA-73FF-20C4-8AE33E4442B5</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo" id="68FA2760-3214-2354-240B-87553E113A01">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>7C31821F-2E1C-FC22-4404-90BAE13D386D</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="modelo" id="627F598D-15DD-D91D-2353-D5812716F9EF">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>6710F9D8-2796-A7F5-BA31-3C5835A36C94</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80</dataTypeSize>
+<ownDataTypeParameters>80,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="region" id="DE2494E3-73CB-F3FD-0BDF-1AAF017B15C8">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>726CBE64-2855-75F0-3781-E252D564B8E5</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="15709047-58D6-6FF5-8087-1FE2646C90E1">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>C1B32073-763A-627D-2C5A-E6A27F3ECC2D</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3000</dataTypeSize>
+<ownDataTypeParameters>3000,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="costo" id="AFE00A5E-BD44-F1A8-D1DB-F0B17CFE3AFD">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>1927D71E-EFA5-9414-FD02-4F0A4DC1302A</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="3696E1FD-83B8-88F4-75EC-9068F8EDDFAC">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>15B6E77A-A0B2-613A-E9C8-692488376322</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="9998C0BB-58E0-9DAE-AD6A-9CB6D7983F9A">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>CE13AAD5-162D-7AFC-BAAE-ECF641A22B52</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_lanzamiento" id="1D1D9F52-D67C-EB02-BF24-6880182E896A">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>0DB1BD1B-A1A6-3237-6581-9979BAA00AC7</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado_conserva" id="289748BE-C8A5-CABE-54CA-8DF030C5BE2F">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>1B5CA6C0-C373-5567-91F5-94387AB2030F</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="meses_garantia" id="5F53FDDC-2837-4E9A-727B-2C49FFCC5AAB">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>646E2EE9-DD68-DB1B-DD5E-BFC3BDA25C1A</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="piezas_reemp" id="DD11137B-BA2B-4054-333C-3ECD185BC880">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>48DBE36A-7FA2-847D-2B8C-20AE0D771259</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cant_juegos" id="FCEA6F3D-6320-F1D0-9AB0-5624C4590E78">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>0280B8FC-9315-DF7F-B071-CEAD79FC8086</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="salida_video" id="D9D8B0EE-12B4-7C4C-C101-904D0FB67850">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>EB38594D-AD7E-312D-5844-03D16A456DA6</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut_tienda" id="338FB84B-DDDC-9D46-02A6-0934AE93F5A5">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>D981E9F1-D14B-E5DC-0716-9E53F70564BA</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4B8469E4-A25D-E4BF-E3EB-1ED66C42E3A1" referredColumn="D6FE774A-F08E-A19E-DFB8-443A5B254011"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F467F5B1-0116-BEC1-8BB4-43F2DECCCAE2" name="CONSOLA_PK">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>FF854ECA-33F2-D5C3-375A-62A489784625</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="68FA2760-3214-2354-240B-87553E113A01"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C331D6F7-F4B1-9602-9140-787316DB1AF8" name="CONSOLA_TIENDA_FK">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>9CE5D766-9027-FC1C-7BF2-B3C45CD0BEF0</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="338FB84B-DDDC-9D46-02A6-0934AE93F5A5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="D79F5020-576B-11C8-E0AA-F3163886A7E5">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 22:49:48 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="retronexus" id="F4C5C240-F703-188E-EAC2-FAF37BA8C2FE" version="3.5">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 22:49:47 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>F4C5C240-F703-188E-EAC2-FAF37BA8C2FE</designId>
+</OSDM_Design>

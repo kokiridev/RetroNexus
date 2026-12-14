@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4B8469E4-A25D-E4BF-E3EB-1ED66C42E3A1" containerWithKeyObject="3652B185-F7AF-7B96-AE51-17C76C4C6614" localFKIndex="C331D6F7-F4B1-9602-9140-787316DB1AF8" name="CONSOLA_TIENDA_FK">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>9CE5D766-9027-FC1C-7BF2-B3C45CD0BEF0</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<referredTableLongName>TIENDA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E2685E56-D4BD-665C-F75B-BBB391FA50CA</referredTableID>
+<keyObject>263081DE-DFDB-9D92-0974-7842405DF329</keyObject>
+<referredKeyID>263081DE-DFDB-9D92-0974-7842405DF329</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rut_tienda</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

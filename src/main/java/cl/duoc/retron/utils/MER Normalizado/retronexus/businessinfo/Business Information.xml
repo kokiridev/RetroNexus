@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="E9943F7C-9D5E-AC7C-3978-4089D3DFFCAC">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 22:49:48 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

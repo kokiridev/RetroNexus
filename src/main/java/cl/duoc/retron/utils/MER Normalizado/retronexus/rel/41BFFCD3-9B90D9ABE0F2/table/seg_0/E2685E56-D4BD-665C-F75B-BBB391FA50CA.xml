@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E2685E56-D4BD-665C-F75B-BBB391FA50CA" name="TIENDA">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>836E3448-DE29-7CE4-749E-1C3E9D900E8D</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_tienda" id="D6FE774A-F08E-A19E-DFB8-443A5B254011">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>0A7A277F-1C65-FA25-DB30-237E519CDD71</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_local" id="98CE3E42-3C1A-4543-E5C4-D3C88ADA138E">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>0860A290-5D96-9F8E-AF56-797A6CEBD1C1</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="419D5443-2252-289C-05C4-B3B50EAC8A38">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>09348B36-6C3E-730D-2225-39729E8125AA</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="capacidad_total" id="8C7FB1BA-4CD0-95BC-53F4-F181C2437477">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>08DD27F4-C739-5DD2-E332-A815FBB390EA</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="263081DE-DFDB-9D92-0974-7842405DF329" name="TIENDA_PK">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:57:53 UTC</createdTime>
+<generatorID>E3D90950-2B3C-63E2-21ED-4E2B85B0DDF3</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D6FE774A-F08E-A19E-DFB8-443A5B254011"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

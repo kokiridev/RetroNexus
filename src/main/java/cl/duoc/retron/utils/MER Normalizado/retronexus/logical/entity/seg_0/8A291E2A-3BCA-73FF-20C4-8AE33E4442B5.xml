@@ -1,0 +1,182 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8A291E2A-3BCA-73FF-20C4-8AE33E4442B5" name="CONSOLA">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:00:47 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo" id="7C31821F-2E1C-FC22-4404-90BAE13D386D">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:01:03 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modelo" id="6710F9D8-2796-A7F5-BA31-3C5835A36C94">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:01:08 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="region" id="726CBE64-2855-75F0-3781-E252D564B8E5">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:01:09 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="C1B32073-763A-627D-2C5A-E6A27F3ECC2D">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:01:16 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="costo" id="1927D71E-EFA5-9414-FD02-4F0A4DC1302A">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:01:18 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="15B6E77A-A0B2-613A-E9C8-692488376322">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:01:27 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo" id="CE13AAD5-162D-7AFC-BAAE-ECF641A22B52">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:12:40 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_lanzamiento" id="0DB1BD1B-A1A6-3237-6581-9979BAA00AC7">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:35:24 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_conserva" id="1B5CA6C0-C373-5567-91F5-94387AB2030F">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:52:03 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="meses_garantia" id="646E2EE9-DD68-DB1B-DD5E-BFC3BDA25C1A">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:52:05 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="piezas_reemp" id="48DBE36A-7FA2-847D-2B8C-20AE0D771259">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:52:05 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cant_juegos" id="0280B8FC-9315-DF7F-B071-CEAD79FC8086">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:52:05 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="salida_video" id="EB38594D-AD7E-312D-5844-03D16A456DA6">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:52:06 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_tienda" id="D981E9F1-D14B-E5DC-0716-9E53F70564BA">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:53:52 UTC</createdTime>
+<generatorID>9CE5D766-9027-FC1C-7BF2-B3C45CD0BEF0</generatorID>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<referedAttribute>0A7A277F-1C65-FA25-DB30-237E519CDD71</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FF854ECA-33F2-D5C3-375A-62A489784625" name="CONSOLA PK">
+<createdBy>roger</createdBy>
+<createdTime>2026-12-13 23:12:03 UTC</createdTime>
+<ownerDesignName>retronexus</ownerDesignName>
+<engineerTo>
+<item key="41BFFCD3-D3E5-2FDC-845D-9B90D9ABE0F2" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7C31821F-2E1C-FC22-4404-90BAE13D386D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
